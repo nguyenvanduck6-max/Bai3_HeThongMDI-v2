@@ -1,0 +1,4 @@
+﻿HUONG DAN MO VA CHAY PROJECT Bai3_HeThongMDI:
+1. Chuot phai vao file .zip -> chon "Extract All..." (Giai nen) ra mot thu muc tren may tinh (KHONG nhap mo truc tiep ben trong file .zip).
+2. Mo thu muc vua giai nen -> nhap dup vao file Bai3_HeThongMDI.sln.
+3. Nhan phim F5 (hoac nut Start tren thanh cong cu) de chay chuong trinh.
